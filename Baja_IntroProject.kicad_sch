@@ -9456,7 +9456,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 140.97) (xy 176.53 140.97)
+			(xy 167.64 140.97) (xy 176.53 140.97)
 		)
 		(stroke
 			(width 0)
@@ -10596,7 +10596,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 138.43) (xy 176.53 138.43)
+			(xy 167.64 138.43) (xy 176.53 138.43)
 		)
 		(stroke
 			(width 0)
@@ -12084,6 +12084,26 @@
 		)
 		(uuid "06277bab-3622-43ac-b512-e9f344b12c14")
 	)
+	(label "CANR_N"
+		(at 265.43 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c0caa95-5f73-4326-9dd2-3629115e1e19")
+	)
+	(label "CANH_-"
+		(at 311.15 200.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c49ad1e-935e-4bf3-b874-db42611dbc84")
+	)
 	(label "AOUT2"
 		(at 383.54 90.17 180)
 		(effects
@@ -12104,7 +12124,17 @@
 		)
 		(uuid "25e0e700-778c-447d-8675-d3ee593b6f05")
 	)
-	(label "USBDN"
+	(label "CANR_P"
+		(at 167.64 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28be1a18-7485-4f49-a210-a96b68806b32")
+	)
+	(label "USBD_N"
 		(at 81.28 73.66 0)
 		(effects
 			(font
@@ -12134,16 +12164,6 @@
 		)
 		(uuid "37a4b803-3e54-46c3-8eec-8795f76cecc6")
 	)
-	(label "CANRX-"
-		(at 265.43 194.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "40814680-443a-4dd6-bd7a-aab55cad036f")
-	)
 	(label "nRESET"
 		(at 289.56 121.92 0)
 		(effects
@@ -12154,7 +12174,7 @@
 		)
 		(uuid "40896493-3925-4098-b6b1-8c5817266308")
 	)
-	(label "USBDP"
+	(label "USBD_P"
 		(at 81.28 124.46 0)
 		(effects
 			(font
@@ -12194,16 +12214,6 @@
 			(justify left bottom)
 		)
 		(uuid "4c04451e-0e62-47c8-8184-eb8a990adf06")
-	)
-	(label "CANRX-"
-		(at 168.91 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "61beb513-4c35-41b1-a80f-729daaf8c5b3")
 	)
 	(label "SCL"
 		(at 234.95 115.57 0)
@@ -12245,7 +12255,7 @@
 		)
 		(uuid "7686e8c8-def4-4ab4-bfda-21c64714e91c")
 	)
-	(label "USBDN"
+	(label "USBD_N"
 		(at 208.28 120.65 0)
 		(effects
 			(font
@@ -12305,6 +12315,16 @@
 		)
 		(uuid "9a4915ba-6025-478a-a695-7ab6e0a1b0f1")
 	)
+	(label "CANR_N"
+		(at 167.64 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ae5bd60-d873-4f00-98f2-c90cd2c943fe")
+	)
 	(label "JTDI"
 		(at 289.56 119.38 0)
 		(effects
@@ -12314,16 +12334,6 @@
 			(justify left bottom)
 		)
 		(uuid "9d24c771-cadc-4738-a58c-3817ec6bf098")
-	)
-	(label "CANTX+"
-		(at 168.91 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9f471fbe-c10b-40ff-a77b-4a12cca9f881")
 	)
 	(label "JTDI"
 		(at 208.28 130.81 0)
@@ -12405,6 +12415,16 @@
 		)
 		(uuid "c74d2a0c-f72f-4f8f-829e-66ce983c341b")
 	)
+	(label "USBDIN_N"
+		(at 57.15 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c79e5e89-0795-4b8b-b68c-1d5b0e7b46e8")
+	)
 	(label "nRESET"
 		(at 149.86 176.53 0)
 		(effects
@@ -12415,7 +12435,7 @@
 		)
 		(uuid "c9e9f3df-295c-4454-90f2-cbd03e4f1a35")
 	)
-	(label "CANTX+"
+	(label "CANR_P"
 		(at 265.43 191.77 0)
 		(effects
 			(font
@@ -12423,7 +12443,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d534d04f-0803-42ee-95ea-17aded03dd53")
+		(uuid "d07447b8-3676-40fd-8e5c-2116890a362e")
 	)
 	(label "AOUT3"
 		(at 383.54 127 180)
@@ -12435,7 +12455,7 @@
 		)
 		(uuid "d6cb7775-3b9d-42a1-bd28-1b66de5bdaf3")
 	)
-	(label "USBDP"
+	(label "USBD_P"
 		(at 208.28 123.19 0)
 		(effects
 			(font
@@ -12444,6 +12464,16 @@
 			(justify left bottom)
 		)
 		(uuid "e3e04d64-3f41-4b33-9311-0d46bfa6c1f4")
+	)
+	(label "CANH_+"
+		(at 311.15 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed179caf-a2b2-48c3-bb09-98917df181af")
 	)
 	(label "SCL"
 		(at 87.63 168.91 0)
@@ -12474,6 +12504,16 @@
 			(justify left bottom)
 		)
 		(uuid "fa02437a-0a78-42dd-ba87-3bd6fbce2a87")
+	)
+	(label "USBDIN_P"
+		(at 58.42 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ffbc0b29-6032-493c-ae74-4e857a79e186")
 	)
 	(symbol
 		(lib_id "SYS_27:WL-SFTW_3528_PLCC4")
@@ -13488,7 +13528,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_Amphenol_12401948E412A"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4085"
 			(at 35.56 90.17 0)
 			(hide yes)
 			(show_name no)
